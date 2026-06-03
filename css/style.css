@@ -1,0 +1,145 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;700&display=swap');
+
+body {
+    background-color: #0a0a0a;
+    background-image: url('https://w.wallhaven.cc/full/vq/wallhaven-vq815p.png');
+    background-size: cover;  
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ff1a1a;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: #fffefe;
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    letter-spacing: 4px;
+}
+
+.form-control {
+    background-color: #1a1a1a;
+    border: 2px solid #ff1a1a;
+    color: #f0f0f0;
+    font-family: 'Oswald', sans-serif;
+}
+
+.form-control:focus {
+    background-color: #1a1a1a;
+    border-color: #ff4444;
+    color: #f0f0f0;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+.form-control::placeholder {
+    color: #666;
+}
+
+
+.btn-primary {
+    background-color: #ff1a1a;
+    border: none;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+    background-color: #cc0000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.btn-secondary {
+    background-color: #333;
+    border: 2px solid #666;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+.btn-secondary:hover {
+    background-color: #444;
+    border-color: #ff1a1a;
+}
+
+.btn-success {
+    background-color: #1a5c1a;
+    border: 2px solid #2d8c2d;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+.btn-success:hover {
+    background-color: #2d8c2d;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.btn-warning {
+    background-color: #8c6800;
+    border: 2px solid #cc9900;
+    color: #f0f0f0;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+.btn-warning:hover {
+    background-color: #cc9900;
+    box-shadow: 0 0 10px rgba(255, 200, 0, 0.3);
+}
+
+.list-group-item {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #f0f0f0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #222;
+    border-color: #ff1a1a;
+}
+
+.btn-danger {
+    background-color: #8c0000;
+    border: none;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.btn-danger:hover {
+    background-color: #ff1a1a;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.btn-warning.btn-sm {
+    background-color: #5c4400;
+    border: 1px solid #cc9900;
+    color: #f0f0f0;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.btn-warning.btn-sm:hover {
+    background-color: #cc9900;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #ff1a1a;
+    cursor: pointer;
+}
+
+/* hecho por Carrizo Silva Yaqueline Ailen aunque la página se vea demasiado dark !!*/
